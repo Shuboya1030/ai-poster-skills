@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "Your Brand",
+    "colors": {
+      "bg": "#F5F2EC",
+      "ink": "#1F1B16",
+      "inkSoft": "#4A443C",
+      "accent": "#2E5D3C",
+      "accentSoft": "#A9D2AF"
+    },
+    "fonts": {
+      "display": "Noto Serif SC, serif",
+      "body": "Noto Sans SC, sans-serif"
+    },
+    "logo": "./assets/logo.svg"
+  },
+  "targets": {
+    "wechat-900": { "width": 900, "height": 383 },
+    "wechat-1283": { "width": 1283, "height": 383 },
+    "wechat-200": { "width": 200, "height": 200 },
+    "linkedin-header": { "width": 600, "height": 322 }
+  },
+  "paths": {
+    "assetsDir": "./assets",
+    "outDir": "./output"
+  }
+}

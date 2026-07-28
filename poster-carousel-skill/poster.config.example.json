@@ -1,0 +1,34 @@
+{
+  "brand": {
+    "name": "Your Brand",
+    "colors": {
+      "bg": "#F5F2EC",
+      "card": "#FFFFFF",
+      "ink": "#1F1B16",
+      "inkSoft": "#4A443C",
+      "inkMute": "#8A8378",
+      "line": "#E0D9CC",
+      "accent": "#2E5D3C",
+      "accentSoft": "#A9D2AF"
+    },
+    "fonts": {
+      "display": "Noto Serif SC, serif",
+      "body": "Noto Sans SC, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    }
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1350
+  },
+  "paths": {
+    "copySource": "./copy/source.md",
+    "assetsDir": "./assets",
+    "outDir": "./output"
+  },
+  "copyRules": {
+    "language": "en",
+    "verbatim": true,
+    "forbiddenTerms": []
+  }
+}
